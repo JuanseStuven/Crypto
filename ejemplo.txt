@@ -12,4 +12,4 @@ tenga esa version y te cambia a esa rama, es decir quedas "parado" en esta rama
 git checkout "nombre de la rama" --> sirve para "pararte" en la rama con el nombre que pongas
 git branch -a --> devuelve una lista con todas las ramas que tenes creadas
 
-version 1.0
+version 1.1
