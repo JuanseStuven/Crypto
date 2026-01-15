@@ -1,0 +1,15 @@
+git status --> muestra los cambios entre local y el repositorio remoto de github
+git add --> sirve para agregar los cambios en local, es un paso anterior a subirlo 
+y necesita que le pases algun parametro adicional, puede ser el nombre del archivo, o --all, o un . para agregar
+un archivo o todos
+git commit -m "mensaje" --> es el ultimo paso antes de subir los cambios al repositorio, el mensaje es lo que
+vas a ver en el historial de git, puede ser una descripcion del cambio por si en algun momento necesitas volver
+a esa version
+git push --> sirve para subir los cambios al repositorio de github
+git branch --> sirve para cambiar o crear de rama, las ramas sirven para separar los cambios en versiones, por ejemplo
+git checkout -b "version/1.0" --> esto crea una rama con el nombre version/1.0, donde podes subir lo que quieras que
+tenga esa version y te cambia a esa rama, es decir quedas "parado" en esta rama
+git checkout "nombre de la rama" --> sirve para "pararte" en la rama con el nombre que pongas
+git branch -a --> devuelve una lista con todas las ramas que tenes creadas
+
+version 1.0
